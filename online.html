@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PONG Online (LAN)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="status">Conectando...</div>
+
+    <div id="lobby-form">
+      <label>
+        Tu nombre
+        <input type="text" id="my-name" maxlength="20" placeholder="Tu nombre" autocomplete="off">
+      </label>
+      <label>
+        Puntos para ganar (compartido)
+        <select id="win-score">
+          <option value="5">5</option>
+          <option value="7">7</option>
+          <option value="11" selected>11</option>
+          <option value="15">15</option>
+          <option value="21">21</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="pip-area">
+      <div id="name-board">
+        <span id="player-name-left">Jugador Izquierdo</span>
+        <span id="player-name-right">Jugador Derecho</span>
+      </div>
+      <div id="score-board">
+        <span id="score-left">0</span>
+        <span id="score-divider">:</span>
+        <span id="score-right">0</span>
+      </div>
+      <div id="timer">00:00</div>
+      <canvas id="pong" width="800" height="500"></canvas>
+      <div id="message"></div>
+    </div>
+    <div id="controls-hint">
+      Mueve tu pala: W/S o &uarr;/&darr; &nbsp;&nbsp;|&nbsp;&nbsp; Sacar: ESPACIO &nbsp;&nbsp;|&nbsp;&nbsp; Pausa: P
+    </div>
+    <button id="pip-btn" type="button">Flotar ventana (PiP)</button>
+  </div>
+  <script src="online.js"></script>
+</body>
+</html>

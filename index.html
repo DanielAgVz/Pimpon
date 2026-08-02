@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PONG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="menu-screen">
+      <h1>PONG</h1>
+      <form id="menu-form">
+        <label>
+          Nombre Jugador 1 (W/S)
+          <input type="text" id="name-left" maxlength="12" placeholder="Jugador 1" autocomplete="off">
+        </label>
+        <label>
+          Nombre Jugador 2 (&uarr;/&darr;)
+          <input type="text" id="name-right" maxlength="12" placeholder="Jugador 2" autocomplete="off">
+        </label>
+        <label>
+          Puntos para ganar
+          <select id="win-score">
+            <option value="5">5</option>
+            <option value="7">7</option>
+            <option value="11" selected>11</option>
+            <option value="15">15</option>
+            <option value="21">21</option>
+          </select>
+        </label>
+        <button type="submit">Empezar partida</button>
+      </form>
+    </div>
+
+    <div id="game-screen" class="hidden">
+      <div id="pip-area">
+        <div id="name-board">
+          <span id="player-name-left"></span>
+          <span id="player-name-right"></span>
+        </div>
+        <div id="score-board">
+          <span id="score-left">0</span>
+          <span id="score-divider">:</span>
+          <span id="score-right">0</span>
+        </div>
+        <div id="timer">00:00</div>
+        <canvas id="pong" width="800" height="500"></canvas>
+        <div id="message">Pulsa ESPACIO para sacar</div>
+      </div>
+      <div id="controls-hint">
+        Jugador 1: W / S &nbsp;&nbsp;|&nbsp;&nbsp; Jugador 2: ↑ / ↓ &nbsp;&nbsp;|&nbsp;&nbsp; Pausa: P
+      </div>
+      <div id="online-link"><a href="online.html">Jugar en red (LAN)</a></div>
+      <button id="pip-btn" type="button">Flotar ventana (PiP)</button>
+      <button id="menu-btn" type="button">&larr; Volver al menú</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

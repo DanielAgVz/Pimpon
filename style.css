@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#score-board {
+  font-size: 48px;
+  letter-spacing: 24px;
+  display: flex;
+}
+
+#score-divider {
+  opacity: 0.5;
+}
+
+canvas {
+  background: #000;
+  border: 2px solid #fff;
+  max-width: 100%;
+  height: auto;
+}
+
+#message {
+  font-size: 18px;
+  min-height: 24px;
+}
+
+#timer {
+  font-size: 20px;
+  letter-spacing: 4px;
+  opacity: 0.85;
+}
+
+#controls-hint {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+#status {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+#online-link {
+  font-size: 13px;
+}
+
+#online-link a {
+  color: #fff;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#game-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#menu-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid #fff;
+  padding: 32px 40px;
+}
+
+#menu-screen h1 {
+  font-size: 40px;
+  letter-spacing: 12px;
+}
+
+#menu-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 260px;
+}
+
+#menu-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+#menu-form input,
+#menu-form select {
+  background: #000;
+  color: #fff;
+  border: 2px solid #fff;
+  font-family: inherit;
+  font-size: 16px;
+  padding: 6px 8px;
+}
+
+#menu-form button,
+#menu-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#menu-form button:hover,
+#menu-btn:hover {
+  background: #ccc;
+}
+
+#pip-btn:hover:not(:disabled) {
+  background: #333;
+}
+
+#menu-btn,
+#pip-btn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+#pip-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#pip-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+#name-board {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 800px;
+  font-size: 16px;
+  padding: 0 24px;
+}
+
+#lobby-form {
+  display: flex;
+  gap: 24px;
+  align-items: flex-end;
+  border: 1px solid #fff;
+  padding: 12px 20px;
+}
+
+#lobby-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+#lobby-form input,
+#lobby-form select {
+  background: #000;
+  color: #fff;
+  border: 2px solid #fff;
+  font-family: inherit;
+  font-size: 15px;
+  padding: 6px 8px;
+}
+
+#lobby-form select:disabled {
+  opacity: 0.5;
+}
